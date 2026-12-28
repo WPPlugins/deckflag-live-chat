@@ -1,0 +1,76 @@
+/* The page of the plugin: Settings > Deckflag. Colors and controls are those of WordPress. */
+
+.deckflag {
+	max-width: 760px;
+}
+
+.deckflag h1 {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.deckflag h1 svg {
+	border: 1px solid #c3c4c7;
+}
+
+.deckflag-panel {
+	margin-block: 16px;
+	padding: 4px 24px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	background: #fff;
+}
+
+.deckflag-panel p,
+.deckflag-panel li {
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.deckflag-panel .description {
+	font-size: 13px;
+}
+
+.deckflag-panel code {
+	overflow-wrap: anywhere;
+}
+
+/* The state is always written in words, the mark only helps to find it. */
+.deckflag-panel[data-state] h2::before {
+	content: "";
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	margin-inline-end: 10px;
+	border: 2px solid #52637a;
+}
+
+.deckflag-panel[data-state="on"] h2::before {
+	border-color: #0a7f5a;
+	background: #0a7f5a;
+}
+
+.deckflag-panel[data-state="copy"] h2::before {
+	background: linear-gradient(to right, #52637a 50%, transparent 50%);
+}
+
+.deckflag-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-block: 14px;
+}
+
+.deckflag-row input {
+	flex: 1 1 260px;
+	max-width: none;
+}
+
+.deckflag-legal {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 16px;
+	color: #50575e;
+}
